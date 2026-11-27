@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Маңызды сұрақ... 💕</title>
+</head>
+<body bgcolor="#FFF0F5" text="#4A235A">
+
+    <br><br>
+    <center>
+        <table width="95%" bgcolor="#FFFFFF" border="2" bordercolor="#F48FB1" cellpadding="25" cellspacing="0">
+            <tr>
+                <td align="center">
+                    <font size="6">🥂✨</font>
+                    <br><br>
+                    <font face="Georgia, serif" size="5" color="#880E4F">
+                        <b>Сүйкімді Көтенчик!</b>
+                    </font>
+                    <br><br>
+                    <font face="Verdana, sans-serif" size="3" color="#333333">
+                        Екеуіміздің бірге жүргенімізге бүгін тура <b>1 жыл</b> толды! 
+                        Осы ерекше күнді атап өту үшін сені бүгін кешкі асқа шақырғым келеді. 
+                        Екеуіміз ғана, әдемі кеш, жылы әңгіме...
+                    </font>
+                    <br><br>
+                    <font face="Georgia, serif" size="5" color="#C2185B">
+                        <b>Бүгін менімен кешкі асқа барасың ба?</b>
+                    </font>
+                    <br><br><br>
+
+                    <a href="kuanysh.html">
+                        <button id="yesBtn" style="background-color: #4CAF50; color: white; font-size: 20px; padding: 15px 35px; border: none; border-radius: 8px; cursor: pointer;">
+                            <b>ИӘ, әрине! ❤️</b>
+                        </button>
+                    </a>
+
+                    <br><br>
+
+                    <button id="noBtn" ontouchstart="qashu()" onmouseover="qashu()" onclick="qashu()" style="background-color: #F44336; color: white; font-size: 16px; padding: 12px 25px; border: none; border-radius: 8px; cursor: pointer;">
+                        Жоқ 😜
+                    </button>
+
+                </td>
+            </tr>
+        </table>
+    </center>
+
+    <script>
+        let size = 20;
+        function qashu() {
+            var noBtn = document.getElementById("noBtn");
+            var yesBtn = document.getElementById("yesBtn");
+            
+            noBtn.style.position = "fixed";
+            var x = Math.floor(Math.random() * (window.innerWidth - 120));
+            var y = Math.floor(Math.random() * (window.innerHeight - 80));
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+            
+            size += 6;
+            yesBtn.style.fontSize = size + "px";
+        }
+    </script>
+
+</body>
+</html>
